@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
             userAgent: '*',
             allow: '/',
         },
-        sitemap: 'https://srptravels.in/sitemap.xml',
+        sitemap: 'https://srptravelsomr.com/sitemap.xml',
     };
 }

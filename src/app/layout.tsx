@@ -67,18 +67,18 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   alternates: {
-    canonical: "https://srptravels.in",
+    canonical: "https://srptravelsomr.com",
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://srptravels.in",
+  "@id": "https://srptravelsomr.com",
   name: "SRP Tours and Travels",
   description:
     "SRP Tours and Travels offers reliable car rental, outstation trips, airport transfers, group tours and corporate travel across India from Navalur, OMR, Chennai.",
-  url: "https://srptravels.in",
+  url: "https://srptravelsomr.com",
   telephone: ["+918056079886", "+919566058118"],
   email: "srptravels@gmail.com",
   address: {
@@ -146,4 +146,4 @@ export default function RootLayout({
     </html>
   );
 }
- 
+
